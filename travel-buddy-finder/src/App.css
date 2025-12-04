@@ -1,0 +1,175 @@
+/* Soft pastel theme */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fdf6ff;  /* light pink background */
+}
+
+/* NAVBAR */
+.navbar {
+  background: #f7c8e0;  /* baby pink */
+  padding: 15px;
+  display: flex;
+  gap: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+  color: #5a005f;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* INPUT BOXES */
+input {
+  width: 300px;
+  padding: 10px;
+  border: 2px solid #f3b6d4;
+  border-radius: 8px;
+  outline: none;
+  background: white;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #e25faa;
+  box-shadow: 0 0 5px #e25faa;
+}
+
+/* BUTTONS */
+button {
+  background: #e25faa; 
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #c9408f;
+}
+
+/* CARD STYLE */
+.card {
+  width: 250px;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 15px;
+  background: #ffffff;
+  border: 2px solid #f3b6d4;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+/* HEADINGS */
+h1, h2 {
+  color: #b03d94;
+  font-weight: bold;
+}
+
+
+
+
+/* Soft Pastel Theme */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: #fff6fa;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #f7c8e0;
+  padding: 15px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar a {
+  color: #6b045d;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* CENTER ALL PAGES */
+.page-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #f3b6d4;
+  border-radius: 10px;
+  background: #ffffff;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #e25faa;
+  box-shadow: 0 0 5px #e25faa;
+}
+
+/* BUTTONS */
+button {
+  background: #e25faa;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #c93f8c;
+}
+
+/* CARD STYLE */
+.card {
+  width: 280px;
+  padding: 20px;
+  margin: 20px auto;
+  background: #fff;
+  border: 2px solid #f3b6d4;
+  border-radius: 15px;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* HEADINGS */
+h1,
+h2 {
+  text-align: center;
+  color: #b03d94;
+}
